@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T13:04:39.016186+00:00",
+ "updated_at": "2026-11-29T09:27:03.195867+00:00",
  "holdings_file": "holdings.xlsx",
  "funds": {
   "Kotak Emerging Equity Scheme Growth": {
@@ -44,7 +44,7 @@
   },
   "SBI Large & Midcap Fund- Regular Plan -Growth": {
    "code": "103024",
-   "nav": "ok, latest 2026-11-26",
+   "nav": "ok, latest 2026-11-27",
    "factsheet": "fresh (fetched 2026-11-28)"
   },
   "Quant Large Cap Fund - Regular Plan - Growth": {
@@ -59,7 +59,7 @@
   },
   "SBI Infratructure Fund - Regular Plan - Growth": {
    "code": "106096",
-   "nav": "ok, latest 2026-11-26",
+   "nav": "ok, latest 2026-11-27",
    "factsheet": "fresh (fetched 2026-11-28)"
   },
   "Bandhan Large & Mid Cap Fund - Regular Plan - Growth": {
@@ -74,7 +74,7 @@
   },
   "SBI Quality Fund - Regular Growth": {
    "code": "154175",
-   "nav": "ok, latest 2026-11-26",
+   "nav": "ok, latest 2026-11-27",
    "factsheet": "fresh (fetched 2026-11-28)"
   },
   "Abakkus Flexi Cap Fund - Regular - Growth": {
