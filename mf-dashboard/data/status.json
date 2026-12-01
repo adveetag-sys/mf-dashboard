@@ -1,86 +1,86 @@
 {
- "updated_at": "2026-12-01T18:06:14.095221+00:00",
+ "updated_at": "2026-12-01T22:43:56.828288+00:00",
  "holdings_file": "holdings.xlsx",
  "funds": {
   "Kotak Emerging Equity Scheme Growth": {
    "code": "104908",
    "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 78 holdings"
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "ICICI Prudential Focused Equity Fund": {
    "code": "111957",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 45 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "HDFC Flexi Cap Fund Growth": {
    "code": "101762",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 90 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "DSP Equity Opportunities Fund": {
    "code": "103819",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 75 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "HDFC Small Cap Fund - Growth Option": {
    "code": "130502",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 90 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Invesco India Smallcap Fund - Regular Plan - Growth": {
    "code": "145139",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 76 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Kotak Multicap Fund-Regular Plan-Growth": {
    "code": "149182",
    "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 78 holdings"
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "ICICI Prudential Dividend Yield Equity Fund Growth Option": {
    "code": "129310",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 77 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "SBI Large & Midcap Fund- Regular Plan -Growth": {
    "code": "103024",
    "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 95 holdings"
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Quant Large Cap Fund - Regular Plan - Growth": {
    "code": "150441",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 30 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Canara Robeco Multicap Fund Regular Growth": {
    "code": "151821",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 113 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "SBI Infratructure Fund - Regular Plan - Growth": {
    "code": "106096",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 52 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Bandhan Large & Mid Cap Fund - Regular Plan - Growth": {
    "code": "108596",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 136 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Invesco India Focused Fund - Growth": {
    "code": "148483",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 29 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "SBI Quality Fund - Regular Growth": {
    "code": "154175",
    "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 53 holdings"
+   "factsheet": "fresh (fetched 2026-12-01)"
   },
   "Abakkus Flexi Cap Fund - Regular - Growth": {
    "code": "154041",
-   "nav": "ok, latest 2026-11-30",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 50 holdings"
+   "nav": "ok, latest 2026-12-01",
+   "factsheet": "fresh (fetched 2026-12-01)"
   }
  },
  "log": [
@@ -90,5 +90,5 @@
   "2026-09: couldn't find 'ICICI Prudential Dividend Yield Equity Fund Growth Option' in the files in amc_portfolios/2026-09.",
   "2026-09: couldn't find 'Invesco India Focused Fund - Growth' in the files in amc_portfolios/2026-09."
  ],
- "nifty50": "ok, latest 2026-12-01"
+ "nifty50": "ok, latest 2026-11-30"
 }
