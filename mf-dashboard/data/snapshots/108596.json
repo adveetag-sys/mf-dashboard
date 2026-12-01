@@ -649,18 +649,19 @@
     "expense_ratio": 1.12,
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
     "fund_manager": "Ritika Behera; Gaurav Satra; Rahul Agarwal; Manish Gunwani",
-    "launch_date": null,
-    "return_1y": 3.5,
-    "return_3y": 17.37,
-    "return_5y": 17.94,
-    "cat_return_1y": 2.49,
-    "cat_return_3y": 13.11,
-    "cat_return_5y": 13.04,
+    "launch_date": "2013-01-01",
+    "return_1y": 5.01,
+    "return_3y": 17.12,
+    "return_5y": 18.27,
+    "cat_return_1y": 2.23,
+    "cat_return_3y": 12.98,
+    "cat_return_5y": 12.97,
     "pe": 20.17,
     "pb": 2.81,
     "turnover": 141.0,
     "isin": "INF194K01V89",
-    "amfi_code": "118419"
+    "amfi_code": "118419",
+    "volatility": 15.7674
    },
    "holdings": [
     {
@@ -1986,7 +1987,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-11-28"
+   "fetched_on": "2026-12-01"
   }
  }
 }

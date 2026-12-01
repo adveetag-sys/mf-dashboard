@@ -14,18 +14,19 @@
     "expense_ratio": 1.09,
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "fund_manager": "Vaibhav Dusad; Sharmila D'Silva",
-    "launch_date": null,
-    "return_1y": 4.31,
-    "return_3y": 18.63,
-    "return_5y": 17.11,
-    "cat_return_1y": 5.82,
-    "cat_return_3y": 13.99,
-    "cat_return_5y": 12.77,
+    "launch_date": "2013-01-10",
+    "return_1y": 4.9,
+    "return_3y": 18.15,
+    "return_5y": 17.31,
+    "cat_return_1y": 5.35,
+    "cat_return_3y": 13.79,
+    "cat_return_5y": 12.65,
     "pe": 27.61,
     "pb": 3.79,
     "turnover": 235.0,
     "isin": "INF109K018N2",
-    "amfi_code": "120722"
+    "amfi_code": "120722",
+    "volatility": 15.0837
    },
    "holdings": [
     {
@@ -532,7 +533,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-11-28"
+   "fetched_on": "2026-12-01"
   }
  }
 }
