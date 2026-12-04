@@ -363,7 +363,7 @@
     "benchmark": "NIFTY 200 Quality 30 Total Return Index",
     "risk": "Very High",
     "aum_cr": 2621.15,
-    "expense_ratio": 1.33,
+    "expense_ratio": 1.31,
     "exit_load": "Exit load of 1%, if redeemed within 6 months.",
     "fund_manager": "Anup Upadhyay",
     "launch_date": null,
@@ -956,7 +956,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }

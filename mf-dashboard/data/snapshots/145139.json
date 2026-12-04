@@ -11,13 +11,13 @@
     "benchmark": "BSE 250 SmallCap Total Return Index",
     "risk": "Moderately High Riskometer",
     "aum_cr": 16319.58,
-    "expense_ratio": 0.62,
+    "expense_ratio": 0.61,
     "exit_load": "Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 1 year.",
     "fund_manager": "Taher Badshah; Aditya Khemani",
     "launch_date": "2018-10-30",
-    "return_1y": 23.02,
-    "return_3y": 21.29,
-    "return_5y": 21.34,
+    "return_1y": 23.24,
+    "return_3y": 20.74,
+    "return_5y": 20.95,
     "cat_return_1y": 10.38,
     "cat_return_3y": 13.48,
     "cat_return_5y": 15.82,
@@ -26,7 +26,7 @@
     "turnover": 22.0,
     "isin": "INF205K013T3",
     "amfi_code": "145137",
-    "volatility": 18.0721
+    "volatility": 18.0617
    },
    "holdings": [
     {
@@ -812,7 +812,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }

@@ -626,9 +626,9 @@
     "exit_load": "Exit load of 1% if redeemed within 1 year\r\n",
     "fund_manager": "Dhruv Muchhal; Amit Ganatra",
     "launch_date": "2013-01-01",
-    "return_1y": 7.78,
-    "return_3y": 17.49,
-    "return_5y": 19.21,
+    "return_1y": 6.99,
+    "return_3y": 16.75,
+    "return_5y": 18.61,
     "cat_return_1y": 3.67,
     "cat_return_3y": 12.8,
     "cat_return_5y": 12.17,
@@ -637,7 +637,7 @@
     "turnover": 13.24,
     "isin": "INF179K01UT0",
     "amfi_code": "118955",
-    "volatility": 17.0472
+    "volatility": 17.0418
    },
    "holdings": [
     {
@@ -1549,7 +1549,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }

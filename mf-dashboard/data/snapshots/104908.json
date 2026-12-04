@@ -535,9 +535,9 @@
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 365 days",
     "fund_manager": "Atul Bhole",
     "launch_date": "2013-01-01",
-    "return_1y": 5.05,
-    "return_3y": 15.41,
-    "return_5y": 16.28,
+    "return_1y": 5.56,
+    "return_3y": 14.83,
+    "return_5y": 15.74,
     "cat_return_1y": 3.76,
     "cat_return_3y": 14.57,
     "cat_return_5y": 15.67,
@@ -546,7 +546,7 @@
     "turnover": 29.49,
     "isin": "INF174K01LT0",
     "amfi_code": "119775",
-    "volatility": 15.331
+    "volatility": 15.3266
    },
    "holdings": [
     {
@@ -1350,7 +1350,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }

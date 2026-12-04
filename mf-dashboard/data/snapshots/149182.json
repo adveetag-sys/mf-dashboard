@@ -549,9 +549,9 @@
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
     "fund_manager": "Abhishek Bisen; Devender Singhal",
     "launch_date": "2021-09-29",
-    "return_1y": 5.81,
-    "return_3y": 16.51,
-    "return_5y": 18.75,
+    "return_1y": 5.08,
+    "return_3y": 15.43,
+    "return_5y": 18.08,
     "cat_return_1y": 6.37,
     "cat_return_3y": 14.82,
     "cat_return_5y": 15.12,
@@ -560,7 +560,7 @@
     "turnover": 46.03,
     "isin": "INF174KA1HV3",
     "amfi_code": "149185",
-    "volatility": 15.5112
+    "volatility": 15.5022
    },
    "holdings": [
     {
@@ -1364,7 +1364,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }

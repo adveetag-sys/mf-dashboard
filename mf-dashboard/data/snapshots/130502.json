@@ -631,11 +631,11 @@
     "aum_cr": 38960.36,
     "expense_ratio": 0.79,
     "exit_load": "Exit load of 1% if redeemed within 1 year",
-    "fund_manager": "Chirag Setalvad; Gopal Agrawal",
+    "fund_manager": "Chirag Setalvad; Gopal Agrawal; Harish Bihani",
     "launch_date": "2013-01-01",
-    "return_1y": -3.0,
-    "return_3y": 7.85,
-    "return_5y": 14.32,
+    "return_1y": -2.22,
+    "return_3y": 7.79,
+    "return_5y": 14.13,
     "cat_return_1y": 10.38,
     "cat_return_3y": 13.48,
     "cat_return_5y": 15.82,
@@ -644,7 +644,7 @@
     "turnover": 6.02,
     "isin": "INF179KA1RW5",
     "amfi_code": "130503",
-    "volatility": 16.1786
+    "volatility": 16.1725
    },
    "holdings": [
     {
@@ -1556,7 +1556,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-01"
+   "fetched_on": "2026-12-04"
   }
  }
 }
