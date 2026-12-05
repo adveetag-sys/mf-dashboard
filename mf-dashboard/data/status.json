@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T09:52:49.617489+00:00",
+ "updated_at": "2026-12-05T13:32:11.872400+00:00",
  "holdings_file": "holdings.xlsx",
  "funds": {
   "Kotak Emerging Equity Scheme Growth": {
@@ -30,12 +30,12 @@
   "Invesco India Smallcap Fund - Regular Plan - Growth": {
    "code": "isin-INF205K011T7",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 76 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Kotak Multicap Fund-Regular Plan-Growth": {
    "code": "isin-INF174KA1HS9",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 78 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "ICICI Prudential Dividend Yield Equity Fund Growth Option": {
    "code": "129310",
@@ -50,12 +50,12 @@
   "Quant Large Cap Fund - Regular Plan - Growth": {
    "code": "isin-INF966L01AW4",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 30 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Canara Robeco Multicap Fund Regular Growth": {
    "code": "isin-INF760K01KR2",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 113 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "SBI Infratructure Fund - Regular Plan - Growth": {
    "code": "106096",
@@ -70,17 +70,17 @@
   "Invesco India Focused Fund - Growth": {
    "code": "isin-INF205KA1189",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 29 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "SBI Quality Fund - Regular Growth": {
    "code": "isin-INF200KB1AD3",
    "nav": "ok, latest 2026-12-02",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 53 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Abakkus Flexi Cap Fund - Regular - Growth": {
    "code": "isin-INF2JJD01169",
    "nav": "ok, latest 2026-12-03",
-   "factsheet": "ok (groww), portfolio as of 2026-10-30, 50 holdings"
+   "factsheet": "fresh (fetched 2026-12-05)"
   }
  },
  "log": [
@@ -96,11 +96,8 @@
   "2026-09: couldn't find 'Invesco India Smallcap Fund - Regular Plan - Growth' in the files in amc_portfolios/2026-09.",
   "2026-09: couldn't find 'Kotak Multicap Fund-Regular Plan-Growth' in the files in amc_portfolios/2026-09.",
   "2026-09: couldn't find 'ICICI Prudential Dividend Yield Equity Fund Growth Option' in the files in amc_portfolios/2026-09.",
-  "2026-09: read 29 holdings for 'Quant Large Cap Fund - Regular Plan - Growth' from quant_Large_Cap_Fund_30_Sep_2026.xlsx:quant_Large_Cap_Fund.",
   "2026-09: couldn't find 'Canara Robeco Multicap Fund Regular Growth' in the files in amc_portfolios/2026-09.",
-  "2026-09: couldn't find 'Invesco India Focused Fund - Growth' in the files in amc_portfolios/2026-09.",
-  "2026-09: read 49 holdings for 'SBI Quality Fund - Regular Growth' from All-Schemes-Monthly-Portfolio---as-on-30th-September-2026.xlsx:SQLF.",
-  "2026-09: read 50 holdings for 'Abakkus Flexi Cap Fund - Regular - Growth' from Final_Monthly_Portolio_Sep30_2026_fd59e57829.xlsx:ABAFC."
+  "2026-09: couldn't find 'Invesco India Focused Fund - Growth' in the files in amc_portfolios/2026-09."
  ],
  "nifty50": "ok, latest 2026-12-04"
 }
