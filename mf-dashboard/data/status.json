@@ -1,85 +1,85 @@
 {
- "updated_at": "2026-12-05T13:32:11.872400+00:00",
+ "updated_at": "2026-12-06T09:31:19.236615+00:00",
  "holdings_file": "holdings.xlsx",
  "funds": {
   "Kotak Emerging Equity Scheme Growth": {
    "code": "104908",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "ICICI Prudential Focused Equity Fund": {
    "code": "111957",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "HDFC Flexi Cap Fund Growth": {
    "code": "101762",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "DSP Equity Opportunities Fund": {
    "code": "103819",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "HDFC Small Cap Fund - Growth Option": {
    "code": "130502",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "Invesco India Smallcap Fund - Regular Plan - Growth": {
    "code": "isin-INF205K011T7",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Kotak Multicap Fund-Regular Plan-Growth": {
    "code": "isin-INF174KA1HS9",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "ICICI Prudential Dividend Yield Equity Fund Growth Option": {
    "code": "129310",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "SBI Large & Midcap Fund- Regular Plan -Growth": {
    "code": "103024",
-   "nav": "ok, latest 2026-12-02",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "Quant Large Cap Fund - Regular Plan - Growth": {
    "code": "isin-INF966L01AW4",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Canara Robeco Multicap Fund Regular Growth": {
    "code": "isin-INF760K01KR2",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "SBI Infratructure Fund - Regular Plan - Growth": {
    "code": "106096",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "Bandhan Large & Mid Cap Fund - Regular Plan - Growth": {
    "code": "108596",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-04)"
   },
   "Invesco India Focused Fund - Growth": {
    "code": "isin-INF205KA1189",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "SBI Quality Fund - Regular Growth": {
    "code": "isin-INF200KB1AD3",
-   "nav": "ok, latest 2026-12-02",
+   "nav": "ok, latest 2026-12-03",
    "factsheet": "fresh (fetched 2026-12-05)"
   },
   "Abakkus Flexi Cap Fund - Regular - Growth": {
    "code": "isin-INF2JJD01169",
-   "nav": "ok, latest 2026-12-03",
+   "nav": "ok, latest 2026-12-04",
    "factsheet": "fresh (fetched 2026-12-05)"
   }
  },
