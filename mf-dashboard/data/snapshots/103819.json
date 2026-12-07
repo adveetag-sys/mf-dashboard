@@ -524,22 +524,22 @@
     "benchmark": "NIFTY Large Midcap 250 Total Return Index",
     "risk": "Moderately High Riskometer",
     "aum_cr": 21825.25,
-    "expense_ratio": 0.79,
+    "expense_ratio": 0.78,
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 months.",
     "fund_manager": "Rohit Singhania; Nilesh Aiya",
     "launch_date": "2013-01-01",
-    "return_1y": 1.62,
-    "return_3y": 12.97,
-    "return_5y": 13.82,
-    "cat_return_1y": 2.23,
-    "cat_return_3y": 12.98,
-    "cat_return_5y": 12.97,
+    "return_1y": 1.49,
+    "return_3y": 12.45,
+    "return_5y": 13.86,
+    "cat_return_1y": 3.91,
+    "cat_return_3y": 11.75,
+    "cat_return_5y": 12.88,
     "pe": 20.99,
     "pb": 3.15,
     "turnover": 39.0,
     "isin": "INF740K01PL6",
     "amfi_code": "119218",
-    "volatility": 15.8987
+    "volatility": 15.8964
    },
    "holdings": [
     {
@@ -1316,7 +1316,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-04"
+   "fetched_on": "2026-12-07"
   }
  }
 }

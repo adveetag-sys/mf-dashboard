@@ -11,22 +11,22 @@
     "benchmark": "BSE 500 Total Return Index",
     "risk": "Moderately High Riskometer",
     "aum_cr": 17247.77,
-    "expense_ratio": 1.09,
+    "expense_ratio": 1.06,
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "fund_manager": "Vaibhav Dusad; Sharmila D'Silva",
     "launch_date": "2013-01-10",
-    "return_1y": 4.3,
-    "return_3y": 17.49,
-    "return_5y": 16.86,
-    "cat_return_1y": 5.35,
-    "cat_return_3y": 13.79,
-    "cat_return_5y": 12.65,
+    "return_1y": 4.14,
+    "return_3y": 17.08,
+    "return_5y": 16.91,
+    "cat_return_1y": 7.21,
+    "cat_return_3y": 12.58,
+    "cat_return_5y": 12.64,
     "pe": 27.61,
     "pb": 3.79,
     "turnover": 235.0,
     "isin": "INF109K018N2",
     "amfi_code": "120722",
-    "volatility": 15.079
+    "volatility": 15.0769
    },
    "holdings": [
     {
@@ -533,7 +533,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-04"
+   "fetched_on": "2026-12-07"
   }
  }
 }
