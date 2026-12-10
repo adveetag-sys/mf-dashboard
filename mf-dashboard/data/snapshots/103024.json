@@ -640,9 +640,9 @@
     "exit_load": "Exit load of 0.10% if redeemed within 30 days.",
     "fund_manager": "Pradeep Kesavan; Saurabh Pant",
     "launch_date": "2013-01-01",
-    "return_1y": 1.17,
-    "return_3y": 11.75,
-    "return_5y": 13.19,
+    "return_1y": 2.85,
+    "return_3y": 11.76,
+    "return_5y": 13.11,
     "cat_return_1y": 3.91,
     "cat_return_3y": 11.75,
     "cat_return_5y": 12.88,
@@ -651,7 +651,7 @@
     "turnover": 35.0,
     "isin": "INF200K01UJ5",
     "amfi_code": "119721",
-    "volatility": 14.9965
+    "volatility": 14.9926
    },
    "holdings": [
     {
@@ -1608,7 +1608,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-07"
+   "fetched_on": "2026-12-10"
   }
  }
 }

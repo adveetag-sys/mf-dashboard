@@ -645,23 +645,23 @@
     "sub_category": "Large & MidCap",
     "benchmark": "NIFTY Large Midcap 250 Total Return Index",
     "risk": "Moderately High Riskometer",
-    "aum_cr": 20916.46,
+    "aum_cr": 23460.2,
     "expense_ratio": 1.12,
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
     "fund_manager": "Ritika Behera; Gaurav Satra; Rahul Agarwal; Manish Gunwani",
     "launch_date": "2013-01-01",
-    "return_1y": 4.76,
-    "return_3y": 15.82,
-    "return_5y": 17.64,
+    "return_1y": 6.95,
+    "return_3y": 15.84,
+    "return_5y": 17.37,
     "cat_return_1y": 3.91,
     "cat_return_3y": 11.75,
     "cat_return_5y": 12.88,
-    "pe": 20.17,
-    "pb": 2.81,
+    "pe": 21.58,
+    "pb": 2.83,
     "turnover": 141.0,
     "isin": "INF194K01V89",
     "amfi_code": "118419",
-    "volatility": 15.7606
+    "volatility": 15.7541
    },
    "holdings": [
     {
@@ -1987,7 +1987,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-07"
+   "fetched_on": "2026-12-10"
   }
  }
 }

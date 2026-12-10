@@ -10,14 +10,14 @@
     "sub_category": "Focused",
     "benchmark": "BSE 500 Total Return Index",
     "risk": "Moderately High",
-    "aum_cr": 6486.06,
-    "expense_ratio": 0.64,
+    "aum_cr": 7584.09,
+    "expense_ratio": 0.63,
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 365 days",
     "fund_manager": "Hiten Jain; Taher Badshah",
     "launch_date": "2020-09-29",
-    "return_1y": 20.85,
-    "return_3y": 20.83,
-    "return_5y": 16.61,
+    "return_1y": 24.79,
+    "return_3y": 21.13,
+    "return_5y": 16.84,
     "cat_return_1y": 7.21,
     "cat_return_3y": 12.58,
     "cat_return_5y": 12.64,
@@ -26,7 +26,7 @@
     "turnover": 19.0,
     "isin": "INF205KA1213",
     "amfi_code": "148481",
-    "volatility": 15.2014
+    "volatility": 15.1929
    },
    "holdings": [
     {
@@ -389,7 +389,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-07"
+   "fetched_on": "2026-12-10"
   }
  }
 }

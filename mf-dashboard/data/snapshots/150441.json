@@ -222,23 +222,23 @@
     "sub_category": "Large Cap",
     "benchmark": "NIFTY 100 Total Return Index",
     "risk": "Very High",
-    "aum_cr": 3738.02,
+    "aum_cr": 4037.69,
     "expense_ratio": 1.45,
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "fund_manager": "Varun Pattani; Sameer Kate; Sanjeev Sharma; Sandeep Tandon; Ayusha Kumbhat; Ankit A Pande; Yug Tibrewal; Jignesh Shah",
     "launch_date": "2022-08-10",
-    "return_1y": 4.83,
-    "return_3y": 11.35,
+    "return_1y": 5.75,
+    "return_3y": 10.44,
     "return_5y": 0.0,
     "cat_return_1y": 2.63,
     "cat_return_3y": 10.78,
     "cat_return_5y": 11.15,
-    "pe": 38.7,
-    "pb": 5.65,
+    "pe": 39.63,
+    "pb": 5.39,
     "turnover": 470.0,
     "isin": "INF966L01AT0",
     "amfi_code": "150440",
-    "volatility": 15.2143
+    "volatility": 15.1966
    },
    "holdings": [
     {
@@ -610,7 +610,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-07"
+   "fetched_on": "2026-12-10"
   }
  }
 }

@@ -346,9 +346,9 @@
     "exit_load": "Exit load of 0.50% if redeemed within 30 days.",
     "fund_manager": "Bhavin Vithlani; Pradeep Kesavan",
     "launch_date": "2013-01-01",
-    "return_1y": 3.12,
-    "return_3y": 9.29,
-    "return_5y": 15.94,
+    "return_1y": 3.63,
+    "return_3y": 8.94,
+    "return_5y": 15.47,
     "cat_return_1y": 5.72,
     "cat_return_3y": 13.09,
     "cat_return_5y": 17.57,
@@ -357,7 +357,7 @@
     "turnover": 59.0,
     "isin": "INF200K01RS2",
     "amfi_code": "119700",
-    "volatility": 17.0947
+    "volatility": 17.0879
    },
    "holdings": [
     {
@@ -927,7 +927,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-07"
+   "fetched_on": "2026-12-10"
   }
  }
 }
