@@ -1988,6 +1988,1315 @@
     "video_url"
    ],
    "fetched_on": "2026-12-10"
+  },
+  "2026-11": {
+   "source": "groww",
+   "portfolio_date": "2026-11-29",
+   "metrics": {
+    "scheme_name": "Bandhan Large & Mid Cap Fund Direct Growth",
+    "fund_house": "IDFC Mutual Fund",
+    "category": "Equity",
+    "sub_category": "Large & MidCap",
+    "benchmark": "NIFTY Large Midcap 250 Total Return Index",
+    "risk": "Moderately High Riskometer",
+    "aum_cr": 23460.2,
+    "expense_ratio": 1.12,
+    "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
+    "fund_manager": "Ritika Behera; Gaurav Satra; Rahul Agarwal; Manish Gunwani",
+    "launch_date": "2013-01-01",
+    "return_1y": 6.53,
+    "return_3y": 15.55,
+    "return_5y": 17.2,
+    "cat_return_1y": 5.72,
+    "cat_return_3y": 11.56,
+    "cat_return_5y": 12.61,
+    "pe": 21.58,
+    "pb": 2.83,
+    "turnover": 141.0,
+    "isin": "INF194K01V89",
+    "amfi_code": "118419",
+    "volatility": 15.7518
+   },
+   "holdings": [
+    {
+     "name": "Reverse Repo",
+     "isin": null,
+     "sector": "Unspecified",
+     "instrument": "Reverse Repo",
+     "rating": null,
+     "pct": 6.9491,
+     "market_value": 1630.2814
+    },
+    {
+     "name": "HDFC Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 5.1808,
+     "market_value": 1215.4372
+    },
+    {
+     "name": "ICICI Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 4.0697,
+     "market_value": 954.7517
+    },
+    {
+     "name": "One 97 Communications Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 2.8189,
+     "market_value": 661.3096
+    },
+    {
+     "name": "ICICI Lombard General Insurance Company Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 2.2482,
+     "market_value": 527.4373
+    },
+    {
+     "name": "CNX BANK INDEX-DEC2026",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Index Derivatives",
+     "rating": null,
+     "pct": 2.0586,
+     "market_value": 482.958
+    },
+    {
+     "name": "Axis Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 2.0366,
+     "market_value": 477.7903
+    },
+    {
+     "name": "Zomato Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 2.0284,
+     "market_value": 475.8589
+    },
+    {
+     "name": "Reliance Industries Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.9854,
+     "market_value": 465.7836
+    },
+    {
+     "name": "General Insurance Corporation of India Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.9053,
+     "market_value": 446.9988
+    },
+    {
+     "name": "Bharti Airtel Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.7605,
+     "market_value": 413.0065
+    },
+    {
+     "name": "CNX NIFTY-DEC2026",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Index Derivatives",
+     "rating": null,
+     "pct": 1.6655,
+     "market_value": 390.7212
+    },
+    {
+     "name": "Jindal Stainless Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.5865,
+     "market_value": 372.1939
+    },
+    {
+     "name": "Zydus Lifesciences Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.5753,
+     "market_value": 369.5661
+    },
+    {
+     "name": "Kotak Mahindra Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.5738,
+     "market_value": 369.2065
+    },
+    {
+     "name": "Sun Pharmaceutical Industries Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.378,
+     "market_value": 323.2924
+    },
+    {
+     "name": "IDFC First Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.3374,
+     "market_value": 313.7466
+    },
+    {
+     "name": "Lupin Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.3148,
+     "market_value": 308.465
+    },
+    {
+     "name": "LIC Housing Finance Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.3007,
+     "market_value": 305.1543
+    },
+    {
+     "name": "State Bank of India",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.2885,
+     "market_value": 302.2907
+    },
+    {
+     "name": "Glenmark Pharmaceuticals Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.283,
+     "market_value": 300.9915
+    },
+    {
+     "name": "ITC Ltd",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.2203,
+     "market_value": 286.2763
+    },
+    {
+     "name": "Jindal Steel & Power Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.1851,
+     "market_value": 278.0331
+    },
+    {
+     "name": "3M India Ltd",
+     "isin": null,
+     "sector": "Diversified",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.1534,
+     "market_value": 270.595
+    },
+    {
+     "name": "Multi Commodity Exchange Of India Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.1302,
+     "market_value": 265.1566
+    },
+    {
+     "name": "Infosys Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.123,
+     "market_value": 263.4568
+    },
+    {
+     "name": "Dr. Reddy's Laboratories Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.1103,
+     "market_value": 260.4841
+    },
+    {
+     "name": "Bajaj Finserv Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.1043,
+     "market_value": 259.0638
+    },
+    {
+     "name": "Persistent Systems Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.0969,
+     "market_value": 257.3315
+    },
+    {
+     "name": "Hindustan Petroleum Corporation Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.0531,
+     "market_value": 247.0657
+    },
+    {
+     "name": "Info Edge (India) Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.0507,
+     "market_value": 246.4895
+    },
+    {
+     "name": "Bharat Electronics Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 1.0257,
+     "market_value": 240.6417
+    },
+    {
+     "name": "Oil India Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.9941,
+     "market_value": 233.2154
+    },
+    {
+     "name": "Aurobindo Pharma Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.9659,
+     "market_value": 226.5913
+    },
+    {
+     "name": "Larsen & Toubro Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.9597,
+     "market_value": 225.1439
+    },
+    {
+     "name": "Crompton Greaves Consumer Electricals Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.9301,
+     "market_value": 218.2065
+    },
+    {
+     "name": "Cholamandalam Financial Holdings Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.91,
+     "market_value": 213.4895
+    },
+    {
+     "name": "The Great Eastern Shipping Company Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8649,
+     "market_value": 202.9085
+    },
+    {
+     "name": "Glenmark Life Sciences Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8614,
+     "market_value": 202.0836
+    },
+    {
+     "name": "Biocon Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8415,
+     "market_value": 197.4223
+    },
+    {
+     "name": "Glaxosmithkline Pharmaceuticals Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8379,
+     "market_value": 196.5632
+    },
+    {
+     "name": "Bharat Heavy Electricals Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8367,
+     "market_value": 196.3009
+    },
+    {
+     "name": "Tech Mahindra Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.8032,
+     "market_value": 188.4207
+    },
+    {
+     "name": "Graphite India Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7759,
+     "market_value": 182.0294
+    },
+    {
+     "name": "HDFC Asset Management Company Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7704,
+     "market_value": 180.7359
+    },
+    {
+     "name": "Bajaj Finance Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7576,
+     "market_value": 177.7433
+    },
+    {
+     "name": "Adani Ports and Special Economic Zone Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7554,
+     "market_value": 177.2105
+    },
+    {
+     "name": "Power Finance Corporation Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7242,
+     "market_value": 169.8966
+    },
+    {
+     "name": "Honasa Consumer Ltd.",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7106,
+     "market_value": 166.7145
+    },
+    {
+     "name": "Tube Investments Of India Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.7062,
+     "market_value": 165.6862
+    },
+    {
+     "name": "Fortis Healthcare Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6903,
+     "market_value": 161.9494
+    },
+    {
+     "name": "Life Insurance Corporation of India",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.683,
+     "market_value": 160.2275
+    },
+    {
+     "name": "ICICI Prudential Life Insurance Company Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6663,
+     "market_value": 156.3204
+    },
+    {
+     "name": "Signatureglobal (India) Ltd.",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6539,
+     "market_value": 153.4073
+    },
+    {
+     "name": "Indusind Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6477,
+     "market_value": 151.9633
+    },
+    {
+     "name": "Shriram Transport Finance Company Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6357,
+     "market_value": 149.1383
+    },
+    {
+     "name": "Max Financial Services Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6291,
+     "market_value": 147.5983
+    },
+    {
+     "name": "EPL Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6134,
+     "market_value": 143.8977
+    },
+    {
+     "name": "Jio Financial Services Limited",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.6117,
+     "market_value": 143.4954
+    },
+    {
+     "name": "Indraprastha Gas Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.604,
+     "market_value": 141.7052
+    },
+    {
+     "name": "Sequent Scientific Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5408,
+     "market_value": 126.8663
+    },
+    {
+     "name": "Godrej Industries Ltd",
+     "isin": null,
+     "sector": "Diversified",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5385,
+     "market_value": 126.3411
+    },
+    {
+     "name": "FSN E-Commerce Ventures Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5246,
+     "market_value": 123.063
+    },
+    {
+     "name": "Swiggy Ltd.",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5232,
+     "market_value": 122.7326
+    },
+    {
+     "name": "Tata Communications Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5208,
+     "market_value": 122.1764
+    },
+    {
+     "name": "Bajaj Auto Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5154,
+     "market_value": 120.9157
+    },
+    {
+     "name": "ISGEC Heavy Engineering Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5098,
+     "market_value": 119.5927
+    },
+    {
+     "name": "Cash Margin",
+     "isin": null,
+     "sector": "Unspecified",
+     "instrument": "Cash Margin",
+     "rating": null,
+     "pct": 0.5072,
+     "market_value": 119.0
+    },
+    {
+     "name": "Billionbrains Garage Ventures Ltd.",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.5055,
+     "market_value": 118.5834
+    },
+    {
+     "name": "Usha Martin Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.498,
+     "market_value": 116.8368
+    },
+    {
+     "name": "Shadowfax Technologies Ltd.",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.497,
+     "market_value": 116.6079
+    },
+    {
+     "name": "Sobha Ltd",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4939,
+     "market_value": 115.863
+    },
+    {
+     "name": "Indus Towers Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4789,
+     "market_value": 112.3548
+    },
+    {
+     "name": "PB Fintech Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4747,
+     "market_value": 111.3552
+    },
+    {
+     "name": "AU Small Finance Bank Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4717,
+     "market_value": 110.6707
+    },
+    {
+     "name": "Godrej Properties Ltd",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4616,
+     "market_value": 108.2814
+    },
+    {
+     "name": "Oracle Financial Services Software Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4576,
+     "market_value": 107.349
+    },
+    {
+     "name": "Astrazeneca Pharma India Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4495,
+     "market_value": 105.4584
+    },
+    {
+     "name": "Macrotech Developers Ltd",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4421,
+     "market_value": 103.7109
+    },
+    {
+     "name": "Coal India Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.427,
+     "market_value": 100.1822
+    },
+    {
+     "name": "Varun Beverages Ltd",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4247,
+     "market_value": 99.6244
+    },
+    {
+     "name": "Aster DM Healthcare Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4231,
+     "market_value": 99.2628
+    },
+    {
+     "name": "Urban Company Ltd.",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4228,
+     "market_value": 99.1871
+    },
+    {
+     "name": "Interglobe Aviation Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4046,
+     "market_value": 94.9157
+    },
+    {
+     "name": "Steel Authority Of India Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.404,
+     "market_value": 94.7676
+    },
+    {
+     "name": "Poonawalla Fincorp Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4033,
+     "market_value": 94.6137
+    },
+    {
+     "name": "BSE Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.4028,
+     "market_value": 94.4884
+    },
+    {
+     "name": "Torrent Power Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3983,
+     "market_value": 93.448
+    },
+    {
+     "name": "KSB Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3727,
+     "market_value": 87.4432
+    },
+    {
+     "name": "HCL Technologies Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.367,
+     "market_value": 86.088
+    },
+    {
+     "name": "Mphasis Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3662,
+     "market_value": 85.9097
+    },
+    {
+     "name": "Adani Transmission Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3594,
+     "market_value": 84.3155
+    },
+    {
+     "name": "Ipca Laboratories Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3559,
+     "market_value": 83.5012
+    },
+    {
+     "name": "NLC India Ltd",
+     "isin": null,
+     "sector": "Energy & Utilities",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3557,
+     "market_value": 83.4534
+    },
+    {
+     "name": "Container Corporation Of India Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3538,
+     "market_value": 83.0
+    },
+    {
+     "name": "Tata Chemicals Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3519,
+     "market_value": 82.5665
+    },
+    {
+     "name": "Prestige Estates Projects Ltd",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3513,
+     "market_value": 82.4167
+    },
+    {
+     "name": "Coromandel International Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3266,
+     "market_value": 76.6238
+    },
+    {
+     "name": "Ethos Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3261,
+     "market_value": 76.5065
+    },
+    {
+     "name": "Vedanta Aluminium Metal Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3252,
+     "market_value": 76.2812
+    },
+    {
+     "name": "Cash",
+     "isin": null,
+     "sector": "Unspecified",
+     "instrument": "Cash",
+     "rating": null,
+     "pct": 0.3214,
+     "market_value": 75.3981
+    },
+    {
+     "name": "LT Foods Ltd",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.3136,
+     "market_value": 73.5632
+    },
+    {
+     "name": "PI Industries Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2951,
+     "market_value": 69.2323
+    },
+    {
+     "name": "Indiqube Spaces Ltd.",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2944,
+     "market_value": 69.0675
+    },
+    {
+     "name": "Whirlpool Of India Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2813,
+     "market_value": 66.005
+    },
+    {
+     "name": "UPL Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2762,
+     "market_value": 64.8048
+    },
+    {
+     "name": "DEWAN HOUSING FINANCE CORP. LTD. EQ",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.276,
+     "market_value": 64.7545
+    },
+    {
+     "name": "Hi-Tech Pipes Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2578,
+     "market_value": 60.4833
+    },
+    {
+     "name": "AIA Engineering Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2571,
+     "market_value": 60.3209
+    },
+    {
+     "name": "Cyient Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2546,
+     "market_value": 59.7393
+    },
+    {
+     "name": "Max Estates Ltd",
+     "isin": null,
+     "sector": "Real Estate",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2448,
+     "market_value": 57.4257
+    },
+    {
+     "name": "Cummins India Ltd",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.241,
+     "market_value": 56.5487
+    },
+    {
+     "name": "ideaForge Technology Ltd.",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2401,
+     "market_value": 56.3256
+    },
+    {
+     "name": "Meesho Ltd.",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.227,
+     "market_value": 53.263
+    },
+    {
+     "name": "Abbott India Ltd",
+     "isin": null,
+     "sector": "Healthcare",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2202,
+     "market_value": 51.6501
+    },
+    {
+     "name": "364 Days T Bill 04-02-2027",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Treasury Bills",
+     "rating": null,
+     "pct": 0.2109,
+     "market_value": 49.477
+    },
+    {
+     "name": "Ecos (India) Mobility & Hospitality Ltd.",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.2078,
+     "market_value": 48.7413
+    },
+    {
+     "name": "Mastek Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.1925,
+     "market_value": 45.1562
+    },
+    {
+     "name": "Zee Entertainment Enterprises Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.1669,
+     "market_value": 39.1467
+    },
+    {
+     "name": "Orient Electric Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.165,
+     "market_value": 38.7122
+    },
+    {
+     "name": "Moil Ltd",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.1616,
+     "market_value": 37.9155
+    },
+    {
+     "name": "Globus Spirits Ltd",
+     "isin": null,
+     "sector": "Consumer Staples",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.1542,
+     "market_value": 36.1697
+    },
+    {
+     "name": "Sandhar Technologies Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.149,
+     "market_value": 34.9574
+    },
+    {
+     "name": "Varmora Granito Ltd.",
+     "isin": null,
+     "sector": "Industrials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0913,
+     "market_value": 21.4228
+    },
+    {
+     "name": "Pricol Ltd",
+     "isin": null,
+     "sector": "Consumer Discretionary",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0913,
+     "market_value": 21.4106
+    },
+    {
+     "name": "E2E Networks Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0909,
+     "market_value": 21.3317
+    },
+    {
+     "name": "Jio Platforms Ltd",
+     "isin": null,
+     "sector": "Technology",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0837,
+     "market_value": 19.6479
+    },
+    {
+     "name": "Behari Lal Engineering Ltd.",
+     "isin": null,
+     "sector": "Materials",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0621,
+     "market_value": 14.5759
+    },
+    {
+     "name": "Others Mrgn Money",
+     "isin": null,
+     "sector": "Unspecified",
+     "instrument": "Margin Money",
+     "rating": null,
+     "pct": 0.0393,
+     "market_value": 9.2144
+    },
+    {
+     "name": "PTC India Financial Services Ltd",
+     "isin": null,
+     "sector": "Financial",
+     "instrument": "Equity",
+     "rating": null,
+     "pct": 0.0277,
+     "market_value": 6.4889
+    },
+    {
+     "name": "Net Payables",
+     "isin": null,
+     "sector": "Unspecified",
+     "instrument": "Net Payables",
+     "rating": null,
+     "pct": -4.2668,
+     "market_value": -1001.0014
+    }
+   ],
+   "raw_keys": [
+    "actions",
+    "additional_details",
+    "allotment_date",
+    "alternate_scheme_type",
+    "amc",
+    "amc_info",
+    "amc_page_url",
+    "analysis",
+    "aum",
+    "available_for_investment",
+    "base_expense_ratio",
+    "benchmark",
+    "benchmark_name",
+    "blocked_reason",
+    "brochure_link",
+    "category",
+    "category_info",
+    "closed_date",
+    "closed_scheme",
+    "conditional_maximum_purchase_amount_details",
+    "conditional_maximum_sip_amount_details",
+    "crisil_rating",
+    "description",
+    "direct_scheme_code",
+    "dividend",
+    "doc_required",
+    "exit_load",
+    "expense_ratio",
+    "face_value",
+    "fund_events",
+    "fund_house",
+    "fund_manager",
+    "fund_manager_details",
+    "fund_name",
+    "fund_news",
+    "groww_rating",
+    "groww_scheme_code",
+    "historic_exit_loads",
+    "historic_fund_expense",
+    "holdings",
+    "investment_date_configs",
+    "is_additional_check_req",
+    "is_prime_investment_allowed",
+    "isin",
+    "launch_date",
+    "lock_in",
+    "logo_url",
+    "lumpsum_allowed",
+    "max_sip_investment",
+    "meta_desc",
+    "meta_robots",
+    "meta_title",
+    "min_investment_amount",
+    "min_sip_investment",
+    "min_withdrawal",
+    "mini_additional_investment",
+    "nav",
+    "nav_date",
+    "nfo_image_url",
+    "nfo_risk",
+    "plan_type",
+    "portfolio_turnover",
+    "primary_action",
+    "prod_code",
+    "purchase_multiplier",
+    "redemption_amount_multiple",
+    "redemption_qty_multiplier",
+    "registrar_agent",
+    "regular_search_id",
+    "restricted_tax_statuses",
+    "return_stats",
+    "rta_details",
+    "rta_scheme_code",
+    "scheme_code",
+    "scheme_info_link",
+    "scheme_name",
+    "scheme_type",
+    "search_id",
+    "sid_url",
+    "simple_return",
+    "sip_allowed",
+    "sip_multiplier",
+    "sip_return",
+    "stamp_duty",
+    "stats",
+    "stp_details",
+    "stp_flag",
+    "sub_category",
+    "sub_sub_category",
+    "super_category",
+    "switch_flag",
+    "swp_details",
+    "swp_flag",
+    "swp_frequencies",
+    "unique_groww_scheme_code",
+    "video_url"
+   ],
+   "fetched_on": "2026-12-13"
   }
  }
 }

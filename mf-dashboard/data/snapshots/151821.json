@@ -1997,18 +1997,18 @@
     "exit_load": "Exit load of 1%, if redeemed within 365 days.",
     "fund_manager": "Vishal Mishra; Shridatta Bhandwaldar",
     "launch_date": "2023-07-28",
-    "return_1y": 7.23,
-    "return_3y": 13.02,
+    "return_1y": 6.69,
+    "return_3y": 12.74,
     "return_5y": 0.0,
-    "cat_return_1y": 8.34,
-    "cat_return_3y": 13.61,
-    "cat_return_5y": 15.12,
+    "cat_return_1y": 10.28,
+    "cat_return_3y": 13.54,
+    "cat_return_5y": 14.85,
     "pe": 31.76,
     "pb": 4.46,
     "turnover": 32.0,
     "isin": "INF760K01KO9",
     "amfi_code": "151824",
-    "volatility": 13.8787
+    "volatility": 13.8709
    },
    "holdings": [
     {
@@ -3136,7 +3136,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-10"
+   "fetched_on": "2026-12-13"
   }
  }
 }

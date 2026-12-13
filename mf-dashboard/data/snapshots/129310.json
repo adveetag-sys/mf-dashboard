@@ -838,18 +838,18 @@
     "exit_load": "Exit load of 1%, if redeemed within 1 month.",
     "fund_manager": "Mittul Kalawadia; Sharmila D'Silva",
     "launch_date": "2014-05-16",
-    "return_1y": 0.99,
-    "return_3y": 12.89,
-    "return_5y": 16.95,
-    "cat_return_1y": 2.11,
-    "cat_return_3y": 11.29,
-    "cat_return_5y": 13.54,
+    "return_1y": 0.66,
+    "return_3y": 12.68,
+    "return_5y": 16.93,
+    "cat_return_1y": 3.5,
+    "cat_return_3y": 10.89,
+    "cat_return_5y": 13.35,
     "pe": 19.01,
     "pb": 2.81,
     "turnover": 40.0,
     "isin": "INF109KA1UA0",
     "amfi_code": "129312",
-    "volatility": 14.7596
+    "volatility": 14.7581
    },
    "holdings": [
     {
@@ -1653,7 +1653,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-10"
+   "fetched_on": "2026-12-13"
   }
  }
 }
