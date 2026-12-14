@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-13T19:10:10.221490+00:00",
+ "updated_at": "2026-12-14T16:22:02.840208+00:00",
  "holdings_file": "holdings.xlsx",
  "funds": {
   "Kotak Emerging Equity Scheme Growth": {
    "code": "104908",
-   "nav": "ok, latest 2026-12-10",
+   "nav": "ok, latest 2026-12-11",
    "factsheet": "fresh (fetched 2026-12-13)"
   },
   "ICICI Prudential Focused Equity Fund": {
@@ -24,7 +24,7 @@
   },
   "HDFC Small Cap Fund - Growth Option": {
    "code": "130502",
-   "nav": "ok, latest 2026-12-10",
+   "nav": "ok, latest 2026-12-11",
    "factsheet": "fresh (fetched 2026-12-13)"
   },
   "Invesco India Smallcap Fund - Regular Plan - Growth": {
@@ -34,7 +34,7 @@
   },
   "Kotak Multicap Fund-Regular Plan-Growth": {
    "code": "149182",
-   "nav": "ok, latest 2026-12-10",
+   "nav": "ok, latest 2026-12-11",
    "factsheet": "fresh (fetched 2026-12-13)"
   },
   "ICICI Prudential Dividend Yield Equity Fund Growth Option": {
@@ -90,5 +90,5 @@
   "2026-09: couldn't find 'ICICI Prudential Dividend Yield Equity Fund Growth Option' in the files in amc_portfolios/2026-09.",
   "2026-09: couldn't find 'Invesco India Focused Fund - Growth' in the files in amc_portfolios/2026-09."
  ],
- "nifty50": "ok, latest 2026-12-11"
+ "nifty50": "ok, latest 2026-12-14"
 }
