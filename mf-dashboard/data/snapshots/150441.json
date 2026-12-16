@@ -627,8 +627,8 @@
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "fund_manager": "Varun Pattani; Sameer Kate; Sanjeev Sharma; Sandeep Tandon; Ayusha Kumbhat; Ankit A Pande; Yug Tibrewal; Jignesh Shah",
     "launch_date": "2022-08-10",
-    "return_1y": 4.81,
-    "return_3y": 10.28,
+    "return_1y": 4.24,
+    "return_3y": 9.91,
     "return_5y": 0.0,
     "cat_return_1y": 4.06,
     "cat_return_3y": 10.4,
@@ -638,7 +638,7 @@
     "turnover": 470.0,
     "isin": "INF966L01AT0",
     "amfi_code": "150440",
-    "volatility": 15.1825
+    "volatility": 15.1754
    },
    "holdings": [
     {
@@ -992,7 +992,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-13"
+   "fetched_on": "2026-12-16"
   }
  }
 }

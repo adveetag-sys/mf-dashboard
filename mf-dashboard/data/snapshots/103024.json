@@ -1625,10 +1625,10 @@
     "exit_load": "Exit load of 0.10% if redeemed within 30 days.",
     "fund_manager": "Pradeep Kesavan; Saurabh Pant",
     "launch_date": "2013-01-01",
-    "return_1y": 2.76,
-    "return_3y": 11.6,
-    "return_5y": 12.96,
-    "cat_return_1y": 5.72,
+    "return_1y": 2.12,
+    "return_3y": 11.25,
+    "return_5y": 12.99,
+    "cat_return_1y": 5.74,
     "cat_return_3y": 11.56,
     "cat_return_5y": 12.61,
     "pe": 28.51,
@@ -2575,7 +2575,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-13"
+   "fetched_on": "2026-12-16"
   }
  }
 }

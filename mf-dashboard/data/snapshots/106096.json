@@ -940,13 +940,13 @@
     "benchmark": "NIFTY Infrastructure Total Return Index",
     "risk": "High Riskometer",
     "aum_cr": 4964.13,
-    "expense_ratio": 1.16,
+    "expense_ratio": 1.15,
     "exit_load": "Exit load of 0.50% if redeemed within 30 days.",
     "fund_manager": "Bhavin Vithlani; Pradeep Kesavan",
     "launch_date": "2013-01-01",
-    "return_1y": 2.84,
-    "return_3y": 8.63,
-    "return_5y": 15.37,
+    "return_1y": 1.69,
+    "return_3y": 8.26,
+    "return_5y": 15.52,
     "cat_return_1y": 6.86,
     "cat_return_3y": 12.28,
     "cat_return_5y": 16.98,
@@ -955,7 +955,7 @@
     "turnover": 59.0,
     "isin": "INF200K01RS2",
     "amfi_code": "119700",
-    "volatility": 17.0845
+    "volatility": 17.0821
    },
    "holdings": [
     {
@@ -1516,7 +1516,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-13"
+   "fetched_on": "2026-12-16"
   }
  }
 }
