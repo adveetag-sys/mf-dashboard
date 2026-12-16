@@ -1,6 +1,7 @@
 """Mutual fund dashboard (Streamlit). Data is refreshed daily by GitHub Actions."""
 from __future__ import annotations
 
+import calendar
 import html
 import re
 from datetime import date, datetime, timedelta, timezone
@@ -395,22 +396,57 @@ with tabs[0]:
 
 # ---------------------------------------------------------------- Factsheet
 with tabs[1]:
+    # ---- month picker: the whole page shows the factsheet as it stood in the chosen month
+    all_months = sorted({k for f in funds for k, v in f["snaps"].items() if v.get("holdings") or v.get("metrics")})
+    M = all_months[-1] if all_months else None
+    if all_months:
+        mc, _ = st.columns([1, 3])
+        M = mc.selectbox("Month", all_months[::-1], key="fsmonth",
+                         format_func=lambda mo: datetime.strptime(mo, "%Y-%m").strftime("%B %Y")
+                         + ("  (latest)" if mo == all_months[-1] else ""))
+    LATEST = M == (all_months[-1] if all_months else None)
+
+    def view(f):
+        """This fund as of month M: saved months up to M, that month's numbers, notes and 1Y return."""
+        sn = {k: v for k, v in f["snaps"].items() if M and k <= M}
+        cur = sn.get(M, {})
+        if not cur:
+            sn = {}                     # no data that month: don't fall back to an older month
+        if LATEST:
+            tr = f["tr"]
+        else:
+            y, mo = map(int, M.split("-"))
+            end_d = f"{M}-{calendar.monthrange(y, mo)[1]:02d}"
+            tr = A.trailing_returns([r for r in f["nav_hist"] if r[0] <= end_d])
+        met = cur.get("metrics", {})
+        return {"snaps": sn, "has": bool(cur), "metrics": met, "holdings": cur.get("holdings", []),
+                "pdate": cur.get("portfolio_date"), "tr": tr,
+                "category": met.get("sub_category") or met.get("category") or f["category"],
+                "notes": A.study(sn, f["fund"]) if cur else []}
+
     rows = []
     for f in funds:
-        m = f["metrics"]
-        sm = A.summary(f["holdings"])
-        notes = A.study(f["snaps"], f["fund"])
+        f["fv"] = fv = view(f)
+        m = fv["metrics"]
+        sm = A.summary(fv["holdings"])
+        notes = fv["notes"]
         f["notes"] = notes
         r1, c1 = m.get("return_1y"), m.get("cat_return_1y")
-        rows.append({"Fund": f["short"], "Category": f["category"], "AUM ₹Cr": m.get("aum_cr"),
+        rows.append({"Fund": f["short"], "Category": fv["category"], "AUM ₹Cr": m.get("aum_cr"),
                      "Expense %": m.get("expense_ratio"), "P/E": m.get("pe"), "Stocks": sm.get("n_holdings"),
                      "Top 10 %": sm.get("top10"), "Cash & other %": sm.get("cash"),
                      "1Y vs category": (r1 - c1) if (r1 is not None and c1 is not None) else None,
                      "To watch": sum(n["level"] == "watch" for n in notes),
-                     "Portfolio as of": f["portfolio_date"]})
+                     "Portfolio as of": fv["pdate"] or ("no data this month" if not fv["has"] else None)})
     nc = st.column_config.NumberColumn
-    st.markdown("<div class='muted'>Latest factsheet numbers for every fund. Pick one below for the full read.</div>",
-                unsafe_allow_html=True)
+    if LATEST:
+        st.markdown("<div class='muted'>Latest factsheet numbers for every fund. Pick one below for the full read.</div>",
+                    unsafe_allow_html=True)
+    else:
+        st.markdown(f"<div class='muted'>Factsheets as they stood in <b>{datetime.strptime(M, '%Y-%m').strftime('%B %Y')}"
+                    "</b>. Holdings are that month's portfolio; fund size, expense ratio, P/E and returns are the "
+                    "figures last recorded while that portfolio was current. Months loaded from fund-house files "
+                    "have holdings only.</div>", unsafe_allow_html=True)
     df, cfg = styled(rows, {"AUM ₹Cr": "{:,.0f}", "Expense %": "{:.2f}", "P/E": "{:.1f}", "Stocks": "{:.0f}",
                             "Top 10 %": "{:.1f}", "Cash & other %": "{:.1f}", "1Y vs category": "{:+.1f} pp",
                             "To watch": "{:.0f}"})
@@ -419,125 +455,130 @@ with tabs[1]:
     order = sorted(funds, key=lambda f: -sum(n["level"] == "watch" for n in f["notes"]))
     pick = st.selectbox("Fund", [f["short"] for f in order], key="fspick")
     f = next(x for x in funds if x["short"] == pick)
-    m, notes = f["metrics"], f["notes"]
-    st.markdown(f"<div class='fund-h'>{html.escape(f['fund'])}</div>", unsafe_allow_html=True)
-    chips = [f["category"], m.get("benchmark"), f"Manager: {m['fund_manager']}" if m.get("fund_manager") else None,
-             f"Exit load: {m['exit_load']}" if m.get("exit_load") else None,
-             f"Portfolio as of {f['portfolio_date']}" if f["portfolio_date"] else None]
-    st.markdown("<div class='chips'>" + "".join(f"<span class='chip'>{html.escape(str(c))}</span>" for c in chips if c)
-                + "</div>", unsafe_allow_html=True)
-    about = [n for n in notes if n["level"] == "about"]
-    if about:
-        st.markdown(f"<div style='margin:-4px 0 4px'>{html.escape(about[0]['text'])}</div>", unsafe_allow_html=True)
-
-    def vs(r, c):
-        if r is None or c is None:
-            return None, None
-        return f"{r - c:+.1f} pp vs category", direction(r - c)
-
-    s1, d1 = vs(m.get("return_1y"), m.get("cat_return_1y"))
-    s3, d3 = vs(m.get("return_3y"), m.get("cat_return_3y"))
-    kpis([("Fund size", f"₹{m['aum_cr']:,.0f} Cr" if m.get("aum_cr") else "–", None, None),
-          ("Expense ratio (Direct)", pct(m.get("expense_ratio"), 2), None, None),
-          ("P/E · P/B", f"{m['pe']:.1f} · {m['pb']:.1f}" if m.get("pe") and m.get("pb") else
-           (f"{m['pe']:.1f}" if m.get("pe") else "–"), None, None),
-          ("1Y return", pct(m.get("return_1y")), s1, d1),
-          ("3Y return (pa)", pct(m.get("return_3y")), s3, d3),
-          ("Your plan, 1Y", pct(f["tr"].get("1Y")), "from your NAV", None)])
-
-    # ---- top 10 holdings with month-on-month change
-    months_h = [k for k, v in f["snaps"].items() if v.get("holdings")]
-    cur_h = f["snaps"][months_h[-1]]["holdings"] if months_h else []
-    prev_h = f["snaps"][months_h[-2]]["holdings"] if len(months_h) > 1 else None
-    st.markdown("<div class='notes-h'>Top 10 holdings and how they changed from last month</div>",
-                unsafe_allow_html=True)
-    if not cur_h:
-        st.info("Stock-level holdings aren't available for this fund yet.")
+    fv = f["fv"]
+    m, notes = fv["metrics"], f["notes"]
+    if not fv["has"]:
+        st.info(f"No saved data for this fund in {datetime.strptime(M, '%Y-%m').strftime('%B %Y')}. "
+                "Pick a later month.")
     else:
-        eq = sorted([x for x in cur_h if not A.is_cash(x)], key=lambda x: -x["pct"])
-        top10 = eq[:10]
-        back = {}                                   # index in top10 -> last month's weight
-        if prev_h is not None:
-            pr = A.match_names(top10, prev_h)
-            back = {i: prev_h[j]["pct"] for i, j in pr.items()}
-        rows = []
-        for i, x in enumerate(top10, 1):
-            was = back.get(i - 1) if prev_h is not None else None
-            if prev_h is None:
-                move, chg = "–", None
-            elif was is None and f["snaps"][months_h[-2]].get("partial_floor") is not None \
-                    and x["pct"] <= f["snaps"][months_h[-2]]["partial_floor"] + 0.1:
-                move, chg = "Below last month's listed size", None
-            elif was is None:
-                move, chg = "New this month", None
-            else:
-                chg = x["pct"] - was
-                move = "▲ Added" if chg >= A.MOVE_PP else ("▼ Trimmed" if chg <= -A.MOVE_PP else "No real change")
-            rows.append({"Stock": x["name"], "Sector": x.get("sector"), "% of fund": x["pct"],
-                         "Last month %": f"{was:.2f}" if was is not None else "–",
-                         "Change (pp)": f"{chg:+.2f}" if chg is not None else "–", "Move": move})
-        st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", height=38 + 35 * len(rows),
-                     column_config={
-            "% of fund": st.column_config.ProgressColumn(format="%.2f%%", min_value=0,
-                                                         max_value=max(10.0, float(top10[0]["pct"]))),
-            "Last month %": st.column_config.TextColumn(), "Change (pp)": st.column_config.TextColumn()})
-        if prev_h is None:
-            st.markdown(f"<div class='muted'>Only one month of holdings on record ({months_h[-1]}). The change columns "
-                        "fill in automatically once next month's portfolio is published, usually by the 10th–15th.</div>",
-                        unsafe_allow_html=True)
+        st.markdown(f"<div class='fund-h'>{html.escape(f['fund'])}</div>", unsafe_allow_html=True)
+        chips = [fv["category"], m.get("benchmark"), f"Manager: {m['fund_manager']}" if m.get("fund_manager") else None,
+                 f"Exit load: {m['exit_load']}" if m.get("exit_load") else None,
+                 f"Portfolio as of {fv['pdate']}" if fv["pdate"] else None]
+        st.markdown("<div class='chips'>" + "".join(f"<span class='chip'>{html.escape(str(c))}</span>" for c in chips if c)
+                    + "</div>", unsafe_allow_html=True)
+        about = [n for n in notes if n["level"] == "about"]
+        if about:
+            st.markdown(f"<div style='margin:-4px 0 4px'>{html.escape(about[0]['text'])}</div>", unsafe_allow_html=True)
+
+        def vs(r, c):
+            if r is None or c is None:
+                return None, None
+            return f"{r - c:+.1f} pp vs category", direction(r - c)
+
+        s1, d1 = vs(m.get("return_1y"), m.get("cat_return_1y"))
+        s3, d3 = vs(m.get("return_3y"), m.get("cat_return_3y"))
+        kpis([("Fund size", f"₹{m['aum_cr']:,.0f} Cr" if m.get("aum_cr") else "–", None, None),
+              ("Expense ratio (Direct)", pct(m.get("expense_ratio"), 2), None, None),
+              ("P/E · P/B", f"{m['pe']:.1f} · {m['pb']:.1f}" if m.get("pe") and m.get("pb") else
+               (f"{m['pe']:.1f}" if m.get("pe") else "–"), None, None),
+              ("1Y return", pct(m.get("return_1y")), s1, d1),
+              ("3Y return (pa)", pct(m.get("return_3y")), s3, d3),
+              ("Your plan, 1Y", pct(fv["tr"].get("1Y")), "from your NAV" if LATEST else "to month-end, your NAV", None)])
+
+        # ---- top 10 holdings with month-on-month change
+        months_h = [k for k, v in fv["snaps"].items() if v.get("holdings")]
+        cur_h = fv["snaps"][months_h[-1]]["holdings"] if months_h else []
+        prev_h = fv["snaps"][months_h[-2]]["holdings"] if len(months_h) > 1 else None
+        st.markdown("<div class='notes-h'>Top 10 holdings and how they changed from last month</div>",
+                    unsafe_allow_html=True)
+        if not cur_h:
+            st.info("Stock-level holdings aren't available for this fund yet.")
         else:
-            prev_top = sorted([x for x in prev_h if not A.is_cash(x)], key=lambda x: -x["pct"])[:10]
-            in_top = A.match_names(prev_top, top10)
-            in_all = A.match_names(prev_top, cur_h)
-            out = [f"{x['name']} ({x['pct']:.1f}% → {cur_h[in_all[i]]['pct'] if i in in_all else 0:.1f}%)"
-                   for i, x in enumerate(prev_top) if i not in in_top]
-            src = f["snaps"][months_h[-2]].get("source")
-            if f["snaps"][months_h[-2]].get("partial"):
-                src = "amc file"
-                st.markdown(f"<div class='muted'>Last month's file named holdings down to "
-                            f"{f['snaps'][months_h[-2]]['partial_floor']:.2f}%; the smallest "
-                            f"{f['snaps'][months_h[-2]].get('unnamed_pct', 0):.1f}% of the fund wasn't itemised.</div>",
+            eq = sorted([x for x in cur_h if not A.is_cash(x)], key=lambda x: -x["pct"])
+            top10 = eq[:10]
+            back = {}                                   # index in top10 -> last month's weight
+            if prev_h is not None:
+                pr = A.match_names(top10, prev_h)
+                back = {i: prev_h[j]["pct"] for i, j in pr.items()}
+            rows = []
+            for i, x in enumerate(top10, 1):
+                was = back.get(i - 1) if prev_h is not None else None
+                if prev_h is None:
+                    move, chg = "–", None
+                elif was is None and fv["snaps"][months_h[-2]].get("partial_floor") is not None \
+                        and x["pct"] <= fv["snaps"][months_h[-2]]["partial_floor"] + 0.1:
+                    move, chg = "Below last month's listed size", None
+                elif was is None:
+                    move, chg = "New this month", None
+                else:
+                    chg = x["pct"] - was
+                    move = "▲ Added" if chg >= A.MOVE_PP else ("▼ Trimmed" if chg <= -A.MOVE_PP else "No real change")
+                rows.append({"Stock": x["name"], "Sector": x.get("sector"), "% of fund": x["pct"],
+                             "Last month %": f"{was:.2f}" if was is not None else "–",
+                             "Change (pp)": f"{chg:+.2f}" if chg is not None else "–", "Move": move})
+            st.dataframe(pd.DataFrame(rows), hide_index=True, width="stretch", height=38 + 35 * len(rows),
+                         column_config={
+                "% of fund": st.column_config.ProgressColumn(format="%.2f%%", min_value=0,
+                                                             max_value=max(10.0, float(top10[0]["pct"]))),
+                "Last month %": st.column_config.TextColumn(), "Change (pp)": st.column_config.TextColumn()})
+            if prev_h is None:
+                st.markdown(f"<div class='muted'>Only one month of holdings on record ({months_h[-1]}). The change columns "
+                            "fill in automatically once next month's portfolio is published, usually by the 10th–15th.</div>",
                             unsafe_allow_html=True)
-            st.markdown(f"<div class='muted'>Compared {months_h[-2]} → {months_h[-1]}"
-                        + (" (last month from the fund house's own portfolio file)" if src == "amc file" else "") + "."
-                        + (f" Dropped out of the top 10: {html.escape(', '.join(out))}." if out else "") + "</div>",
-                        unsafe_allow_html=True)
-        if prev_h is not None:
-            with st.expander("All holdings with monthly change"):
-                d = A.diff_holdings(prev_h, cur_h, f["snaps"][months_h[-2]].get("partial_floor"))
-                d = d[~d["cash"]].drop(columns=["cash"])
-                st.dataframe(d, hide_index=True, width="stretch")
+            else:
+                prev_top = sorted([x for x in prev_h if not A.is_cash(x)], key=lambda x: -x["pct"])[:10]
+                in_top = A.match_names(prev_top, top10)
+                in_all = A.match_names(prev_top, cur_h)
+                out = [f"{x['name']} ({x['pct']:.1f}% → {cur_h[in_all[i]]['pct'] if i in in_all else 0:.1f}%)"
+                       for i, x in enumerate(prev_top) if i not in in_top]
+                src = fv["snaps"][months_h[-2]].get("source")
+                if fv["snaps"][months_h[-2]].get("partial"):
+                    src = "amc file"
+                    st.markdown(f"<div class='muted'>Last month's file named holdings down to "
+                                f"{f['snaps'][months_h[-2]]['partial_floor']:.2f}%; the smallest "
+                                f"{f['snaps'][months_h[-2]].get('unnamed_pct', 0):.1f}% of the fund wasn't itemised.</div>",
+                                unsafe_allow_html=True)
+                st.markdown(f"<div class='muted'>Compared {months_h[-2]} → {months_h[-1]}"
+                            + (" (last month from the fund house's own portfolio file)" if src == "amc file" else "") + "."
+                            + (f" Dropped out of the top 10: {html.escape(', '.join(out))}." if out else "") + "</div>",
+                            unsafe_allow_html=True)
+            if prev_h is not None:
+                with st.expander("All holdings with monthly change"):
+                    d = A.diff_holdings(prev_h, cur_h, fv["snaps"][months_h[-2]].get("partial_floor"))
+                    d = d[~d["cash"]].drop(columns=["cash"])
+                    st.dataframe(d, hide_index=True, width="stretch")
 
-    left, right = st.columns([1.1, 1], gap="large")
-    with left:
-        groups = [("Worth a look", "watch"), ("What changed", "info"), ("Positives", "good")]
-        tags = {"watch": "Watch", "info": "Info", "good": "Good"}
-        for title, lvl in groups:
-            g = [n for n in notes if n["level"] == lvl]
-            if not g:
-                continue
-            st.markdown(f"<div class='notes-h'>{title}</div>", unsafe_allow_html=True)
-            st.markdown("".join(f"<div class='note' style='--c:{STATUS[lvl]}'><span class='tag'>{tags[lvl]}</span>"
-                                f"<span>{html.escape(n['text'])}</span></div>" for n in g), unsafe_allow_html=True)
-    with right:
-        if cur_h:
-            sw = A.sector_weights(cur_h)
-            top_s = dict(list(sw.items())[:8])
-            st.markdown("<div class='notes-h'>Sectors, % of fund</div>", unsafe_allow_html=True)
-            show(bars(list(top_s), list(top_s.values()), fmt="{:.1f}%", hover_name="% of fund")
-                 .update_traces(marker_color=SERIES[0]))
+        left, right = st.columns([1.1, 1], gap="large")
+        with left:
+            groups = [("Worth a look", "watch"), ("What changed", "info"), ("Positives", "good")]
+            tags = {"watch": "Watch", "info": "Info", "good": "Good"}
+            for title, lvl in groups:
+                g = [n for n in notes if n["level"] == lvl]
+                if not g:
+                    continue
+                st.markdown(f"<div class='notes-h'>{title}</div>", unsafe_allow_html=True)
+                st.markdown("".join(f"<div class='note' style='--c:{STATUS[lvl]}'><span class='tag'>{tags[lvl]}</span>"
+                                    f"<span>{html.escape(n['text'])}</span></div>" for n in g), unsafe_allow_html=True)
+        with right:
+            if cur_h:
+                sw = A.sector_weights(cur_h)
+                top_s = dict(list(sw.items())[:8])
+                st.markdown("<div class='notes-h'>Sectors, % of fund</div>", unsafe_allow_html=True)
+                show(bars(list(top_s), list(top_s.values()), fmt="{:.1f}%", hover_name="% of fund")
+                     .update_traces(marker_color=SERIES[0]))
 
-    hist = []
-    for mo, s in f["snaps"].items():
-        sm, mm = A.summary(s.get("holdings", [])), s.get("metrics", {})
-        hist.append({"Month": mo, "AUM ₹Cr": mm.get("aum_cr"), "Expense %": mm.get("expense_ratio"),
-                     "P/E": mm.get("pe"), "Stocks": sm.get("n_holdings"), "Top 10 %": sm.get("top10"),
-                     "Cash & other %": sm.get("cash"), "Top sector": sm.get("top_sector"), "Manager": mm.get("fund_manager")})
-    if hist:
-        with st.expander(f"Factsheet history ({len(hist)} month{'s' if len(hist) != 1 else ''})"):
-            df, cfg = styled(hist[::-1], {"AUM ₹Cr": "{:,.0f}", "Expense %": "{:.2f}", "P/E": "{:.1f}",
-                                          "Stocks": "{:.0f}", "Top 10 %": "{:.1f}", "Cash & other %": "{:.1f}"})
-            st.dataframe(df, column_config=cfg, hide_index=True, width="stretch")
+        hist = []
+        for mo, s in f["snaps"].items():
+            sm, mm = A.summary(s.get("holdings", [])), s.get("metrics", {})
+            hist.append({"Month": mo, "AUM ₹Cr": mm.get("aum_cr"), "Expense %": mm.get("expense_ratio"),
+                         "P/E": mm.get("pe"), "Stocks": sm.get("n_holdings"), "Top 10 %": sm.get("top10"),
+                         "Cash & other %": sm.get("cash"), "Top sector": sm.get("top_sector"), "Manager": mm.get("fund_manager")})
+        if hist:
+            with st.expander(f"Factsheet history ({len(hist)} month{'s' if len(hist) != 1 else ''})"):
+                df, cfg = styled(hist[::-1], {"AUM ₹Cr": "{:,.0f}", "Expense %": "{:.2f}", "P/E": "{:.1f}",
+                                              "Stocks": "{:.0f}", "Top 10 %": "{:.1f}", "Cash & other %": "{:.1f}"})
+                st.dataframe(df, column_config=cfg, hide_index=True, width="stretch")
 
 # ---------------------------------------------------------------- Across my funds
 with tabs[2]:
