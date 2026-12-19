@@ -942,7 +942,7 @@
     "benchmark": "BSE 500 Total Return Index",
     "risk": "Very High",
     "aum_cr": 9558.69,
-    "expense_ratio": 0.78,
+    "expense_ratio": 0.79,
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 3 months.",
     "fund_manager": "Abhishek Krishnaswami Srinivas; Sanjay Doshi",
     "launch_date": null,
@@ -1490,7 +1490,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-16"
+   "fetched_on": "2026-12-19"
   }
  }
 }
