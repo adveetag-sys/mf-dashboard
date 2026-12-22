@@ -1993,22 +1993,22 @@
     "benchmark": "Nifty 500 Multicap 50:25:25 Total Return Index",
     "risk": "Very High",
     "aum_cr": 6220.52,
-    "expense_ratio": 0.67,
+    "expense_ratio": 0.66,
     "exit_load": "Exit load of 1%, if redeemed within 365 days.",
     "fund_manager": "Vishal Mishra; Shridatta Bhandwaldar",
     "launch_date": "2023-07-28",
-    "return_1y": 7.16,
-    "return_3y": 12.11,
+    "return_1y": 5.44,
+    "return_3y": 12.15,
     "return_5y": 0.0,
-    "cat_return_1y": 10.28,
-    "cat_return_3y": 13.54,
-    "cat_return_5y": 14.85,
+    "cat_return_1y": 10.93,
+    "cat_return_3y": 12.87,
+    "cat_return_5y": 15.56,
     "pe": 31.76,
     "pb": 4.46,
     "turnover": 32.0,
     "isin": "INF760K01KO9",
     "amfi_code": "151824",
-    "volatility": 13.8377
+    "volatility": 13.8353
    },
    "holdings": [
     {
@@ -3136,7 +3136,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-19"
+   "fetched_on": "2026-12-22"
   }
  }
 }
