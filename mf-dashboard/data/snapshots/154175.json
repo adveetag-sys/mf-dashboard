@@ -969,7 +969,7 @@
     "benchmark": "NIFTY 200 Quality 30 Total Return Index",
     "risk": "Very High",
     "aum_cr": 2840.63,
-    "expense_ratio": 1.31,
+    "expense_ratio": 1.32,
     "exit_load": "Exit load of 1%, if redeemed within 6 months.",
     "fund_manager": "Anup Upadhyay",
     "launch_date": null,
@@ -981,7 +981,7 @@
     "cat_return_5y": 11.33,
     "pe": 35.09,
     "pb": 5.81,
-    "turnover": 99.0,
+    "turnover": 111.0,
     "isin": "INF200KB1AG6",
     "amfi_code": "154177"
    },
@@ -1517,7 +1517,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-22"
+   "fetched_on": "2026-12-25"
   }
  }
 }

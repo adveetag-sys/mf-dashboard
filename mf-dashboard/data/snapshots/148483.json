@@ -406,18 +406,18 @@
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 365 days",
     "fund_manager": "Hiten Jain; Taher Badshah",
     "launch_date": "2020-09-29",
-    "return_1y": 24.99,
-    "return_3y": 20.03,
-    "return_5y": 17.94,
+    "return_1y": 23.03,
+    "return_3y": 19.33,
+    "return_5y": 17.19,
     "cat_return_1y": 9.21,
     "cat_return_3y": 11.81,
     "cat_return_5y": 13.1,
     "pe": 37.43,
     "pb": 5.47,
-    "turnover": 19.0,
+    "turnover": 13.0,
     "isin": "INF205KA1213",
     "amfi_code": "148481",
-    "volatility": 15.1674
+    "volatility": 15.1631
    },
    "holdings": [
     {
@@ -780,7 +780,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-22"
+   "fetched_on": "2026-12-25"
   }
  }
 }
