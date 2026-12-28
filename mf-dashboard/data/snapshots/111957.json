@@ -553,9 +553,9 @@
     "return_1y": 1.9,
     "return_3y": 15.67,
     "return_5y": 16.81,
-    "cat_return_1y": 9.21,
-    "cat_return_3y": 11.81,
-    "cat_return_5y": 13.1,
+    "cat_return_1y": 5.65,
+    "cat_return_3y": 11.3,
+    "cat_return_5y": 12.68,
     "pe": 26.47,
     "pb": 3.67,
     "turnover": 119.0,
@@ -1023,7 +1023,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-25"
+   "fetched_on": "2026-12-28"
   }
  }
 }

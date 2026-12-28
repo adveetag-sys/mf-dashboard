@@ -1329,16 +1329,16 @@
     "benchmark": "NIFTY Large Midcap 250 Total Return Index",
     "risk": "Moderately High Riskometer",
     "aum_cr": 24436.37,
-    "expense_ratio": 0.78,
+    "expense_ratio": 0.81,
     "exit_load": "Nil",
     "fund_manager": "Rohit Singhania; Nilesh Aiya",
     "launch_date": "2013-01-01",
     "return_1y": -1.01,
     "return_3y": 10.96,
     "return_5y": 13.85,
-    "cat_return_1y": 6.1,
-    "cat_return_3y": 10.88,
-    "cat_return_5y": 13.25,
+    "cat_return_1y": 2.61,
+    "cat_return_3y": 10.39,
+    "cat_return_5y": 12.83,
     "pe": 20.6,
     "pb": 3.1,
     "turnover": 42.0,
@@ -2094,7 +2094,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-25"
+   "fetched_on": "2026-12-28"
   }
  }
 }
