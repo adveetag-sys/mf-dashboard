@@ -1381,9 +1381,9 @@
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
     "fund_manager": "Abhishek Bisen; Devender Singhal",
     "launch_date": "2021-09-29",
-    "return_1y": 2.57,
-    "return_3y": 13.1,
-    "return_5y": 18.11,
+    "return_1y": 1.98,
+    "return_3y": 11.94,
+    "return_5y": 17.64,
     "cat_return_1y": 7.5,
     "cat_return_3y": 12.41,
     "cat_return_5y": 15.17,
@@ -1392,7 +1392,7 @@
     "turnover": 51.55,
     "isin": "INF174KA1HV3",
     "amfi_code": "149185",
-    "volatility": 15.4548
+    "volatility": 15.4406
    },
    "holdings": [
     {
@@ -1615,7 +1615,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 1.3767,
      "market_value": 461.8
@@ -2029,7 +2029,7 @@
      "name": "Kotak Liquid Plan A Direct - Growth",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Mutual Fund",
+     "instrument": "MF Units",
      "rating": null,
      "pct": 0.238,
      "market_value": 79.8184
@@ -2065,7 +2065,7 @@
      "name": "Cash Margin",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Cash Margin",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.0121,
      "market_value": 4.0662
@@ -2083,7 +2083,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.1839,
      "market_value": -61.6767
@@ -2187,7 +2187,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

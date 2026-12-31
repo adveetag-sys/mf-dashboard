@@ -946,7 +946,7 @@
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 3 months.",
     "fund_manager": "Abhishek Krishnaswami Srinivas; Sanjay Doshi",
     "launch_date": null,
-    "return_1y": null,
+    "return_1y": 13.03,
     "return_3y": null,
     "return_5y": null,
     "cat_return_1y": 3.83,
@@ -981,7 +981,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 5.08,
      "market_value": 486.0476
@@ -1386,7 +1386,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.13,
      "market_value": -12.6091
@@ -1490,7 +1490,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

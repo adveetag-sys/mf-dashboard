@@ -1997,8 +1997,8 @@
     "exit_load": "Exit load of 1%, if redeemed within 365 days.",
     "fund_manager": "Vishal Mishra; Shridatta Bhandwaldar",
     "launch_date": "2023-07-28",
-    "return_1y": 3.5,
-    "return_3y": 11.32,
+    "return_1y": 3.92,
+    "return_3y": 10.59,
     "return_5y": 0.0,
     "cat_return_1y": 7.5,
     "cat_return_3y": 12.41,
@@ -2008,7 +2008,7 @@
     "turnover": 32.0,
     "isin": "INF760K01KO9",
     "amfi_code": "151824",
-    "volatility": 13.8307
+    "volatility": 13.8141
    },
    "holdings": [
     {
@@ -2033,7 +2033,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 3.52,
      "market_value": 218.8741
@@ -3032,7 +3032,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.86,
      "market_value": -51.5569
@@ -3136,7 +3136,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

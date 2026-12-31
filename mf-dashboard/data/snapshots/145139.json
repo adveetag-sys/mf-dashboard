@@ -829,9 +829,9 @@
     "exit_load": "Exit load for units in excess of 10% of the investment, 1% will be charged for redemption within 1 year.",
     "fund_manager": "Taher Badshah; Aditya Khemani",
     "launch_date": "2018-10-30",
-    "return_1y": 26.92,
-    "return_3y": 20.76,
-    "return_5y": 21.7,
+    "return_1y": 28.39,
+    "return_3y": 20.34,
+    "return_5y": 21.06,
     "cat_return_1y": 12.51,
     "cat_return_3y": 11.77,
     "cat_return_5y": 15.77,
@@ -840,7 +840,7 @@
     "turnover": 21.0,
     "isin": "INF205K013T3",
     "amfi_code": "145137",
-    "volatility": 18.013
+    "volatility": 18.0012
    },
    "holdings": [
     {
@@ -1144,7 +1144,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 1.14,
      "market_value": 220.545
@@ -1531,7 +1531,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.25,
      "market_value": -47.7128
@@ -1635,7 +1635,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

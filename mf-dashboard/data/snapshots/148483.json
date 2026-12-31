@@ -406,9 +406,9 @@
     "exit_load": "Exit load for units in excess of 10% of the investment,1% will be charged for redemption within 365 days",
     "fund_manager": "Hiten Jain; Taher Badshah",
     "launch_date": "2020-09-29",
-    "return_1y": 23.03,
-    "return_3y": 19.33,
-    "return_5y": 17.19,
+    "return_1y": 24.81,
+    "return_3y": 19.1,
+    "return_5y": 16.73,
     "cat_return_1y": 5.65,
     "cat_return_3y": 11.3,
     "cat_return_5y": 12.68,
@@ -417,7 +417,7 @@
     "turnover": 13.0,
     "isin": "INF205KA1213",
     "amfi_code": "148481",
-    "volatility": 15.1631
+    "volatility": 15.1508
    },
    "holdings": [
     {
@@ -586,7 +586,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 2.76,
      "market_value": 208.615
@@ -676,7 +676,7 @@
      "name": "Net Receivables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Receivables",
+     "instrument": "Receivables (Due In)",
      "rating": null,
      "pct": 0.12,
      "market_value": 9.2379
@@ -780,7 +780,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

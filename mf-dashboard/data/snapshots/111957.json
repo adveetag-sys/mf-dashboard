@@ -550,9 +550,9 @@
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "fund_manager": "Vaibhav Dusad; Sharmila D'Silva",
     "launch_date": "2013-01-10",
-    "return_1y": 1.9,
-    "return_3y": 15.67,
-    "return_5y": 16.81,
+    "return_1y": 1.99,
+    "return_3y": 14.78,
+    "return_5y": 16.25,
     "cat_return_1y": 5.65,
     "cat_return_3y": 11.3,
     "cat_return_5y": 12.68,
@@ -561,7 +561,7 @@
     "turnover": 119.0,
     "isin": "INF109K018N2",
     "amfi_code": "120722",
-    "volatility": 15.0568
+    "volatility": 15.0538
    },
    "holdings": [
     {
@@ -658,7 +658,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 3.4952,
      "market_value": 678.9602
@@ -829,7 +829,7 @@
      "name": "HDFC Life Insurance Co Ltd Futures",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 0.9138,
      "market_value": 177.5115
@@ -838,7 +838,7 @@
      "name": "\"GOVERNMENT OF INDIA 11/02/2027 MATURING 91 DTB\"",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.7632,
      "market_value": 148.2641
@@ -847,7 +847,7 @@
      "name": "91 DAY T-BILL 28.01.27",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.1581,
      "market_value": 30.7186
@@ -856,7 +856,7 @@
      "name": "Cash Margin",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Cash Margin",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.1441,
      "market_value": 28.0
@@ -865,7 +865,7 @@
      "name": "Adani Power Ltd Futures",
      "isin": null,
      "sector": "Energy & Utilities",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 0.1123,
      "market_value": 21.824
@@ -874,7 +874,7 @@
      "name": "91 Days Tbill (MD 31/12/2026)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0769,
      "market_value": 14.9313
@@ -883,7 +883,7 @@
      "name": "91 Days Tbill (MD 14/01/2027)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0511,
      "market_value": 9.9327
@@ -892,7 +892,7 @@
      "name": "GOVERNMENT OF INDIA 36940 364 DAYS TBILL 15JN27 FV RS 100",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0204,
      "market_value": 3.9725
@@ -901,7 +901,7 @@
      "name": "GOVERNMENT OF INDIA 37630 182 DAYS TBILL 31DC26 FV RS 100",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0154,
      "market_value": 2.9863
@@ -910,7 +910,7 @@
      "name": "91 DAY T-BILL 07.01.27",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0154,
      "market_value": 2.983
@@ -919,7 +919,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -1.1531,
      "market_value": -223.9921
@@ -1023,7 +1023,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

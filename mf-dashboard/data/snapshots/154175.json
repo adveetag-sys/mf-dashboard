@@ -990,7 +990,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 5.8971,
      "market_value": 167.5143
@@ -1278,7 +1278,7 @@
      "name": "Alphabet Inc Forgn. Eq (GOOGL)",
      "isin": null,
      "sector": "Technology",
-     "instrument": "Foreign - Equity",
+     "instrument": "Foreign Equity",
      "rating": null,
      "pct": 1.5005,
      "market_value": 42.6238
@@ -1395,7 +1395,7 @@
      "name": "91 Days Treasury Bill 03-Dec-2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.3519,
      "market_value": 9.997
@@ -1413,7 +1413,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.5898,
      "market_value": -16.7537
@@ -1517,7 +1517,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

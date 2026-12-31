@@ -627,8 +627,8 @@
     "exit_load": "Exit load of 1%, if redeemed within 15 days.",
     "fund_manager": "Varun Pattani; Sameer Kate; Sanjeev Sharma; Sandeep Tandon; Ayusha Kumbhat; Ankit A Pande; Yug Tibrewal; Jignesh Shah",
     "launch_date": "2022-08-10",
-    "return_1y": 1.7,
-    "return_3y": 8.56,
+    "return_1y": 1.42,
+    "return_3y": 7.15,
     "return_5y": 0.0,
     "cat_return_1y": 0.42,
     "cat_return_3y": 8.89,
@@ -638,14 +638,14 @@
     "turnover": 470.0,
     "isin": "INF966L01AT0",
     "amfi_code": "150440",
-    "volatility": 15.1607
+    "volatility": 15.147
    },
    "holdings": [
     {
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 26.828,
      "market_value": 1083.2323
@@ -681,7 +681,7 @@
      "name": "Reliance Industries Ltd Futures",
      "isin": null,
      "sector": "Energy & Utilities",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 8.2777,
      "market_value": 334.2287
@@ -690,7 +690,7 @@
      "name": "Tata Consultancy Services Ltd Futures",
      "isin": null,
      "sector": "Technology",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 7.8274,
      "market_value": 316.048
@@ -735,7 +735,7 @@
      "name": "Bajaj Finance Ltd Futures",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 4.8871,
      "market_value": 197.327
@@ -753,7 +753,7 @@
      "name": "Hindustan Unilever Ltd Futures",
      "isin": null,
      "sector": "Consumer Staples",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 4.5262,
      "market_value": 182.7524
@@ -780,7 +780,7 @@
      "name": "ADANI ENERGY SOLUTIONS LTD^",
      "isin": null,
      "sector": "Energy & Utilities",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 2.6784,
      "market_value": 108.1442
@@ -798,7 +798,7 @@
      "name": "Jindal Steel & Power Ltd Futures",
      "isin": null,
      "sector": "Materials",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 2.3539,
      "market_value": 95.0435
@@ -807,7 +807,7 @@
      "name": "91 Days Treasury Bill 03-Dec-2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.619,
      "market_value": 24.9925
@@ -816,7 +816,7 @@
      "name": "91 DTB  (17-DEC-2026)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.6177,
      "market_value": 24.9394
@@ -825,7 +825,7 @@
      "name": "91 DTB  (24-DEC-2026)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.617,
      "market_value": 24.9124
@@ -834,7 +834,7 @@
      "name": "\"GOVERNMENT OF INDIA 38046 091 DAYS TBILL 18FB27 FV RS 100\"",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.6114,
      "market_value": 24.6858
@@ -843,7 +843,7 @@
      "name": "91 DAYS TBILL RED 10-12-2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.4947,
      "market_value": 19.9727
@@ -852,7 +852,7 @@
      "name": "91 Days Treasury Bill 25-Feb-2027",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.4886,
      "market_value": 19.7264
@@ -861,7 +861,7 @@
      "name": "91 DAY T-BILL 28.01.27",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.3681,
      "market_value": 14.8638
@@ -870,7 +870,7 @@
      "name": "\"GOVERNMENT OF INDIA 38016 091 DAYS TBILL 04FB27 FV RS 100\"",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.2696,
      "market_value": 10.8849
@@ -879,7 +879,7 @@
      "name": "91 Days Tbill (MD 14/01/2027)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.123,
      "market_value": 4.9664
@@ -888,7 +888,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -28.2885,
      "market_value": -1142.2019
@@ -992,7 +992,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

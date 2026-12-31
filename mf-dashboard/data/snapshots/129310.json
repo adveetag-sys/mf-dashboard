@@ -834,13 +834,13 @@
     "benchmark": "NIFTY 500 Total Return Index",
     "risk": "Moderately High Riskometer",
     "aum_cr": 6997.95,
-    "expense_ratio": 0.74,
+    "expense_ratio": 0.75,
     "exit_load": "Exit load of 1%, if redeemed within 1 month.",
     "fund_manager": "Mittul Kalawadia; Sharmila D'Silva",
     "launch_date": "2014-05-16",
-    "return_1y": -2.1,
-    "return_3y": 11.19,
-    "return_5y": 16.77,
+    "return_1y": -2.38,
+    "return_3y": 10.36,
+    "return_5y": 16.09,
     "cat_return_1y": 0.39,
     "cat_return_3y": 9.38,
     "cat_return_5y": 13.26,
@@ -849,7 +849,7 @@
     "turnover": 23.0,
     "isin": "INF109KA1UA0",
     "amfi_code": "129312",
-    "volatility": 14.7436
+    "volatility": 14.7393
    },
    "holdings": [
     {
@@ -991,7 +991,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 1.8588,
      "market_value": 130.0808
@@ -1117,7 +1117,7 @@
      "name": "Embassy Office Parks REIT",
      "isin": null,
      "sector": "Real Estate",
-     "instrument": "Real Estate Investment Trusts",
+     "instrument": "REITs",
      "rating": null,
      "pct": 0.9606,
      "market_value": 67.2192
@@ -1378,7 +1378,7 @@
      "name": "Brookfield India Real Estate Trust REIT",
      "isin": null,
      "sector": "Real Estate",
-     "instrument": "Real Estate Investment Trusts",
+     "instrument": "REITs",
      "rating": null,
      "pct": 0.4178,
      "market_value": 29.2354
@@ -1441,7 +1441,7 @@
      "name": "91 DTB  (17-DEC-2026)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.2423,
      "market_value": 16.9588
@@ -1459,7 +1459,7 @@
      "name": "Cash Margin",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Cash Margin",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.2117,
      "market_value": 14.8164
@@ -1477,7 +1477,7 @@
      "name": "PI Industries Limited",
      "isin": null,
      "sector": "Materials",
-     "instrument": "Futures",
+     "instrument": "Futures (Price Lock)",
      "rating": null,
      "pct": 0.2011,
      "market_value": 14.074
@@ -1513,7 +1513,7 @@
      "name": "GOVERNMENT OF INDIA 36814 364 DAYS TBILL 10DC26 FV RS 100",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0571,
      "market_value": 3.9945
@@ -1522,7 +1522,7 @@
      "name": "91 DTB  (24-DEC-2026)",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.057,
      "market_value": 3.986
@@ -1531,7 +1531,7 @@
      "name": "TVS Holdings Ltd. (Non-convertible Preference Share) A**",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Non Convertible Debenture",
+     "instrument": "Debt",
      "rating": null,
      "pct": 0.0156,
      "market_value": 1.0923
@@ -1549,7 +1549,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.4068,
      "market_value": -28.4697
@@ -1653,7 +1653,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

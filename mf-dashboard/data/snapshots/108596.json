@@ -2004,9 +2004,9 @@
     "exit_load": "Exit Load for units in excess of 10% of the investment,1% will be charged for redemption within 1 year.",
     "fund_manager": "Ritika Behera; Gaurav Satra; Rahul Agarwal; Manish Gunwani",
     "launch_date": "2013-01-01",
-    "return_1y": 3.18,
-    "return_3y": 14.2,
-    "return_5y": 17.41,
+    "return_1y": 3.67,
+    "return_3y": 13.36,
+    "return_5y": 17.03,
     "cat_return_1y": 2.61,
     "cat_return_3y": 10.39,
     "cat_return_5y": 12.83,
@@ -2015,14 +2015,14 @@
     "turnover": 144.0,
     "isin": "INF194K01V89",
     "amfi_code": "118419",
-    "volatility": 15.738
+    "volatility": 15.7321
    },
    "holdings": [
     {
      "name": "Reverse Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Reverse Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 6.9491,
      "market_value": 1630.2814
@@ -2067,7 +2067,7 @@
      "name": "CNX BANK INDEX-DEC2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Index Derivatives",
+     "instrument": "Index F&O (Hedge)",
      "rating": null,
      "pct": 2.0586,
      "market_value": 482.958
@@ -2121,7 +2121,7 @@
      "name": "CNX NIFTY-DEC2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Index Derivatives",
+     "instrument": "Index F&O (Hedge)",
      "rating": null,
      "pct": 1.6655,
      "market_value": 390.7212
@@ -2625,7 +2625,7 @@
      "name": "Cash Margin",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Cash Margin",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.5072,
      "market_value": 119.0
@@ -3057,7 +3057,7 @@
      "name": "364 Days T Bill 04-02-2027",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.2109,
      "market_value": 49.477
@@ -3174,7 +3174,7 @@
      "name": "Others Mrgn Money",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Margin Money",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.0393,
      "market_value": 9.2144
@@ -3192,7 +3192,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -4.2668,
      "market_value": -1001.0014
@@ -3296,7 +3296,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

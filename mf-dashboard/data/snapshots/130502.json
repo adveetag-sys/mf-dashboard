@@ -1573,9 +1573,9 @@
     "exit_load": "Exit load of 1% if redeemed within 1 year",
     "fund_manager": "Chirag Setalvad; Gopal Agrawal; Harish Bihani; Bhagyesh Kagalkar",
     "launch_date": "2013-01-01",
-    "return_1y": -2.25,
-    "return_3y": 6.61,
-    "return_5y": 13.67,
+    "return_1y": -1.89,
+    "return_3y": 5.69,
+    "return_5y": 13.03,
     "cat_return_1y": 12.51,
     "cat_return_3y": 11.77,
     "cat_return_5y": 15.77,
@@ -1584,14 +1584,14 @@
     "turnover": 5.33,
     "isin": "INF179KA1RW5",
     "amfi_code": "130503",
-    "volatility": 16.1462
+    "volatility": 16.142
    },
    "holdings": [
     {
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 8.99,
      "market_value": 3669.4335
@@ -2392,7 +2392,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.08,
      "market_value": -32.2949
@@ -2496,7 +2496,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }

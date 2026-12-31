@@ -1625,9 +1625,9 @@
     "exit_load": "Exit load of 0.10% if redeemed within 30 days.",
     "fund_manager": "Pradeep Kesavan; Saurabh Pant",
     "launch_date": "2013-01-01",
-    "return_1y": -1.54,
-    "return_3y": 9.77,
-    "return_5y": 12.9,
+    "return_1y": -0.9,
+    "return_3y": 9.08,
+    "return_5y": 12.69,
     "cat_return_1y": 2.61,
     "cat_return_3y": 10.39,
     "cat_return_5y": 12.83,
@@ -1636,7 +1636,7 @@
     "turnover": 34.0,
     "isin": "INF200K01UJ5",
     "amfi_code": "119721",
-    "volatility": 14.9791
+    "volatility": 14.9751
    },
    "holdings": [
     {
@@ -1931,7 +1931,7 @@
      "name": "EPAM Systems Inc (EPAM)",
      "isin": null,
      "sector": "Technology",
-     "instrument": "Foreign - Equity",
+     "instrument": "Foreign Equity",
      "rating": null,
      "pct": 1.0548,
      "market_value": 454.0918
@@ -1976,7 +1976,7 @@
      "name": "Repo",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Repo",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.9622,
      "market_value": 414.2388
@@ -2390,7 +2390,7 @@
      "name": "91 Days Treasury Bill 03-Dec-2026",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.1625,
      "market_value": 69.9789
@@ -2417,7 +2417,7 @@
      "name": "\"GOVERNMENT OF INDIA 11/11/2027 MATURING 364 DTB\"",
      "isin": null,
      "sector": "Financial",
-     "instrument": "Treasury Bills",
+     "instrument": "Govt. Bond",
      "rating": null,
      "pct": 0.0765,
      "market_value": 32.9421
@@ -2435,7 +2435,7 @@
      "name": "Cash Margin",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Cash Margin",
+     "instrument": "Margin (Deposit)",
      "rating": null,
      "pct": 0.0163,
      "market_value": 7.0
@@ -2471,7 +2471,7 @@
      "name": "Net Payables",
      "isin": null,
      "sector": "Unspecified",
-     "instrument": "Net Payables",
+     "instrument": "Payables (Due Out)",
      "rating": null,
      "pct": -0.134,
      "market_value": -57.7068
@@ -2575,7 +2575,7 @@
     "unique_groww_scheme_code",
     "video_url"
    ],
-   "fetched_on": "2026-12-28"
+   "fetched_on": "2026-12-31"
   }
  }
 }
